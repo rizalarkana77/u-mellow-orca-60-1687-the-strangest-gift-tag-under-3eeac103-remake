@@ -7,7 +7,7 @@
 Remake entry for the make.fun competition
 [The Strangest Gift Tag Under the Christmas Tree](https://make.fun/bounty/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103).
 
-One tag, 118 of 120 characters. The tag is the letter; the
+One tag, 117 of 120 characters. The tag is the letter; the
 scarf under the tree is only its envelope:
 
 > To Mom, in Dad's best handwriting: he practiced 'I love you' 40 times for this tag. The scarf is merely the envelope.
